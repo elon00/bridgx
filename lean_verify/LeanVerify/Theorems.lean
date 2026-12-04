@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms bridgx_reentrancy_blocked
+#print axioms bridgx_underpaid_rejected
+#print axioms bridgx_zero_owner_rejected
+#print axioms bridgx_mint_preserves_cap
+#print axioms bridgx_mint_conserves_supply_diff
+end LeanVerify
